@@ -338,11 +338,12 @@ class _AuthGateState extends State<AuthGate> {
   Widget _buildLoginScreen() {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
-      body: Center(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(24.0),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 400),
+      body: SafeArea(
+        child: Center(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.all(24.0),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 400),
             child: Card(
               elevation: 8,
               shape: RoundedRectangleBorder(
@@ -784,11 +785,12 @@ class _InactiveUserPageState extends State<InactiveUserPage> {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: Colors.grey.shade50,
-      body: Center(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(24.0),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 500),
+      body: SafeArea(
+        child: Center(
+          child: SingleChildScrollView(
+            padding: const EdgeInsets.all(24.0),
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: 500),
             child: Card(
               elevation: 8,
               shape: RoundedRectangleBorder(
